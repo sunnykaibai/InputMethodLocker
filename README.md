@@ -43,7 +43,7 @@ xcode-select --install
 **2. 克隆仓库**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/InputMethodLocker.git
+git clone https://github.com/sunnykaibai/InputMethodLocker.git
 cd InputMethodLocker
 ```
 
@@ -62,7 +62,7 @@ swift build -c release
 #### 方式二：一键安装
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/InputMethodLocker.git
+git clone https://github.com/sunnykaibai/InputMethodLocker.git
 cd InputMethodLocker
 swift build -c release
 cp .build/release/InputMethodLocker /usr/local/bin/InputMethodLocker
